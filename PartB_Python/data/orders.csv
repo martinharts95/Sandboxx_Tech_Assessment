@@ -1,0 +1,4 @@
+order_id,user_id,order_ts,total_usd,status
+O1,1,5/22/2020,200,paid
+O2,2,5/23/2020,125,pending
+,,,,

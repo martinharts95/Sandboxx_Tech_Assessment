@@ -1,0 +1,4 @@
+order_id,product_id,qty,unit_price_usd
+1,p1,2,20
+2,p2,5,15
+,,,

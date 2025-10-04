@@ -1,0 +1,4 @@
+event_id,user_id,session_id,event_ts,event_name,event_params
+e1,1,s1,8/10/2025 10:15,purchase,"""{'order_id':'o1','value':50.00,'currency':'USD'}"""
+e2,2,s2,8/10/2025 10:20,add_to_cart,"""{'product_id':'p1','qty':1}"""
+,,,,,

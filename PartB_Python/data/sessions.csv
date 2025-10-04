@@ -1,0 +1,4 @@
+session_id,user_id,started_at,source,medium,campaign,device
+s1,1,8/10/2025,google,organic,fall,desktop
+s2,2,8/25/2025,direct,referral ,fall,mobile
+s3,3,9/14/2025,email,referral ,summer,tablet
